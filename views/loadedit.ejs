@@ -1,0 +1,16 @@
+<%- include("partials/header") %>
+
+
+<h1>Enter the Blog title to load the content for editing</h1>
+<div class="container">
+    <form action="/loadEdit" method="POST">
+        <input type="text"  name="title" class="feedback-input" placeholder="Enter your blog title..." required>
+        <input type="submit" class="edit-btn" value="Load Blog">
+    </form>
+</div>
+
+
+    
+
+
+<%- include("partials/footer") %>

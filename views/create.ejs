@@ -1,0 +1,17 @@
+<%- include("partials/header") %>
+
+
+
+    <h1>Create New Blog Post</h1>
+    <div class="container">
+        <form action="/submit" method="POST">
+            <input type="text" name="title" class="feedback-input" placeholder="Enter your blog title..." required>
+            <textarea name="blog" class="feedback-input" placeholder="Write your blog content here..." rows="10" required></textarea>
+            <input type="submit" class="submit-btn" value="Publish Blog">
+        </form>
+    </div>
+
+
+
+
+    <%- include("partials/footer") %>

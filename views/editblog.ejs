@@ -1,0 +1,23 @@
+<%- include("partials/header") %>
+
+
+
+<h1>The title of your blog is: <%= title %></h1>
+<div class="container">
+    <form action="/saveEdit" method="POST">
+        <input type="hidden" name="blogIndex" value="<%= blogIndex %>">
+        <input type="text"  name="editedTitle" class="feedback-input" placeholder="Enter your blog title..." value="<%= title %>" required>
+        <textarea type="text"  name="editedBlog" class="feedback-input" placeholder="Enter your blog content..." required><%= blog %></textarea>
+        <input type="submit" class="edit-btn" value="Save Blog">
+    </form>
+</div>
+
+
+
+
+
+
+
+
+
+<%- include("partials/footer") %>
